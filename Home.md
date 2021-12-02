@@ -1,1 +1,1 @@
-# [Migrating to VenoBox 2](https://github.com/nicolafranchini/VenoBox/wiki/Migrating-to-VenoBox-2)
+## [Migrating to VenoBox 2](https://github.com/nicolafranchini/VenoBox/wiki/Migration)

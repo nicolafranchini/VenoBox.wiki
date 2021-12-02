@@ -81,7 +81,7 @@ overlayClose: true,
 overlayColor: 'rgba(23,23,23,0.85)',
 popup: false,
 ratio: '16x9', // Available: '1x1' | '4x3' | '16x9' | '21x9'
-share: [], // ['facebook', 'twitter', 'linkedin', 'pinterest', 'download']
+share: [], // ['facebook', 'twitter', 'linkedin', 'pinterest', 'email', 'download']
 shareStyle: 'bar', // 'block', 'pill', 'transparent', 'bar'
 spinner: 'bounce', // available: 'plane' | 'chase' | 'bounce' | 'wave' | 'pulse' | 'flow' | 'swing' | 'circle' | 'circle-fade' | 'grid' | 'fold' | 'wander'
 spinColor : '#d2d2d2',

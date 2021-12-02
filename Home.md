@@ -6,10 +6,7 @@ Same plugin but lighter, with more options, better performance, better UX and wi
 ## UX Improvements
 Shorten transitions time, load new item and fade out old item syncronized
 
-
-## Migrating to v2
-
-### Dependencies
+## Dependencies
 Dropped jQuery. You don't need any external library.
 
 

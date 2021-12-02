@@ -13,7 +13,7 @@ new Venobox({
 
 But if you love the jQuery style (or you are too lazy to update your old initializations), the old method is still supported, if the jQuery library is loaded:
 ```
-$('.venobox).venobox();
+$('.venobox').venobox();
 ```
 
 ## Options

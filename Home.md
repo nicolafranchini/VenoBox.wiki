@@ -1,6 +1,6 @@
 # Migrating to VenoBox 2
 
-Since version 2 VenoBox no longer needs jQuery
+Since version 2 VenoBox no longer needs jQuery.
 Same plugin but lighter, with more options, better performance, better UX and without dependencies.
 
 ## UX Improvements

@@ -1,7 +1,6 @@
-## [Migrating to VenoBox 2](https://github.com/nicolafranchini/VenoBox/wiki/Migration)
-# Migrating to VenoBox 2
+## Migrating to VenoBox 2
 
-### Since version 2 VenoBox no longer needs jQuery
+Since version 2 VenoBox no longer needs jQuery
 Same plugin but lighter, with more options, better performance, better UX and without dependencies.
 
 ## UX Improvements

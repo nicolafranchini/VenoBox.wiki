@@ -21,6 +21,8 @@ $('.venobox').venobox();
 ### New Options
 - [x] `selector` Items to be initialized
 - [x] `maxWidth` Max content width
+- [x] `navKeyboard` Max content width
+- [x] `navTouch` Max content width
 - [x] `ratio` For Video and iFrames 
 - [x] `popup` Open specific element on page load
 - [x] `navSpeed` Transition time to silde out items
@@ -68,14 +70,16 @@ border: '0',
 infinigall: false,
 maxWidth: '1200px',
 navigation: true,
+navKeyboard: true,
+navTouch: true,
 navSpeed: 300,
 numeration: false,
 overlayClose: true,
 overlayColor: 'rgba(23,23,23,0.85)',
 popup: false,
 ratio: '16x9', // Available: '1x1' | '4x3' | '16x9' | '21x9'
-share: [], // ['facebook', 'twitter', 'linkedin', 'pinterest', 'email', 'download']
-shareStyle: 'bar', // 'block', 'pill', 'transparent', 'bar'
+share: false,
+shareStyle: 'pill', // 'block', 'pill', 'transparent', 'bar'
 spinner: 'bounce', // available: 'plane' | 'chase' | 'bounce' | 'wave' | 'pulse' | 'flow' | 'swing' | 'circle' | 'circle-fade' | 'grid' | 'fold' | 'wander'
 spinColor : '#d2d2d2',
 titleattr: 'title',
@@ -83,10 +87,4 @@ titlePosition: 'top', // 'top' || 'bottom'
 titleStyle: 'bar', // 'block', 'pill', 'transparent', 'bar'
 toolsBackground: '#1C1C1C', // 'transparent'
 toolsColor: '#d2d2d2',
-onPreOpen: function(){ return true; }, // Return the selected object - set return false to prevent opening
-onPostOpen: function(){}, // Return: current_item, gallIndex, thenext, theprev
-onPreClose: function(){ return true; }, // Return: current_item, gallIndex, thenext, theprev - set return false to prevent closing
-onNavComplete: function(){}, // Return: current_item, gallIndex, thenext, theprev
-onContentLoaded: function(){}, // Return: newcontent
-onInit: function(){}, // Return: plugin obj
 ```

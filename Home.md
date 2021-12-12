@@ -60,7 +60,7 @@ $('.venobox').venobox();
 - [x] `data-maxwidth` overrides the global option `maxWidth`
 - [x] `data-ratio` overrides the global option `ratio`
 
-Full list of current available options: 
+Full list of currently available options: 
 
  ```
 selector: '.venobox',
@@ -75,16 +75,16 @@ navTouch: true,
 navSpeed: 300,
 numeration: false,
 overlayClose: true,
-overlayColor: 'rgba(23,23,23,0.85)',
+overlayColor: 'rgba(23,23,23,0.95)',
 popup: false,
-ratio: '16x9', // Available: '1x1' | '4x3' | '16x9' | '21x9'
+ratio: '16x9', // '1x1' | '4x3' | '16x9' | '21x9'
 share: false,
-shareStyle: 'pill', // 'block', 'pill', 'transparent', 'bar'
-spinner: 'bounce', // available: 'plane' | 'chase' | 'bounce' | 'wave' | 'pulse' | 'flow' | 'swing' | 'circle' | 'circle-fade' | 'grid' | 'fold' | 'wander'
+shareStyle: 'pill', // 'bar' | 'block' | 'pill' | 'transparent'
+spinner: 'bounce', // 'plane' | 'chase' | 'bounce' | 'wave' | 'pulse' | 'flow' | 'swing' | 'circle' | 'circle-fade' | 'grid' | 'fold' | 'wander'
 spinColor : '#d2d2d2',
 titleattr: 'title',
 titlePosition: 'top', // 'top' || 'bottom'
-titleStyle: 'bar', // 'block', 'pill', 'transparent', 'bar'
+titleStyle: 'bar', // 'bar' | 'block' | 'pill' | 'transparent'
 toolsBackground: '#1C1C1C', // 'transparent'
 toolsColor: '#d2d2d2',
 ```

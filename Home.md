@@ -20,6 +20,7 @@ $('.venobox').venobox();
 
 ### New Options
 - [x] `selector` Items to be initialized
+- [x] `customClass` Custom class for the main wrapper .vbox-overlay
 - [x] `maxWidth` Max content width
 - [x] `navKeyboard` Max content width
 - [x] `navTouch` Max content width
@@ -57,8 +58,13 @@ $('.venobox').venobox();
 ## Data attributes
 ### New data attributes
 
+- [x] `data-border` overrides the global option `border`
 - [x] `data-maxwidth` overrides the global option `maxWidth`
 - [x] `data-ratio` overrides the global option `ratio`
+
+### Renamed attributes
+
+- [ ] `data-css` renamed to `data-customclass` overrides the global option `customClass`
 
 Full list of currently available options: 
 

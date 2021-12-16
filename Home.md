@@ -84,7 +84,7 @@ numeration: false,
 overlayClose: true,
 overlayColor: 'rgba(23,23,23,0.95)',
 popup: false,
-ratio: '16x9', // '1x1' | '4x3' | '16x9' | '21x9'
+ratio: '16x9', // '1x1' | '4x3' | '16x9' | '21x9' | 'full'
 share: false,
 shareStyle: 'pill', // 'bar' | 'block' | 'pill' | 'transparent'
 spinner: 'bounce', // 'plane' | 'chase' | 'bounce' | 'wave' | 'pulse' | 'flow' | 'swing' | 'circle' | 'circle-fade' | 'grid' | 'fold' | 'wander'
